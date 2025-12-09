@@ -1,0 +1,5 @@
+{
+  "name": "Copy of DDoSGuard AI",
+  "description": "A machine learning based DDoS mitigation system prototype featuring real-time traffic simulation, BPF filter visualization, and comparative benchmarking.",
+  "requestFramePermissions": []
+}
